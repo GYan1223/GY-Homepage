@@ -6,15 +6,15 @@
     <meta name="description" content="Academic homepage of Gang Yan, Professor at Jilin University and principal investigator of NODI Lab.">
     <title>Gang Yan - Academic Homepage</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261217">
 </head>
 <body>
     <nav class="navbar">
         <div class="container nav-container">
             <div class="nav-links">
-                <a href="index.html">Home</a>
+                <a href="index.html" aria-current="page">Home</a>
                 <a href="publications.html">Publications</a>
-                <a href="project.html">Project</a>
+                <a href="project.html">Projects</a>
                 <!-- <a href="activities.html">Activities</a> -->
             </div>
         </div>
@@ -25,7 +25,7 @@
     <div class="profile-image">
         <img src="images/me_fresh.JPG" alt="Portrait of Gang Yan">
         <div class="profile-content">
-            <h2>Gang Yan (燕刚)</h2>
+            <h1>Gang Yan (燕刚)</h1>
             <p>Full Professor</p>
             <p>Jilin University</p>
             
@@ -35,10 +35,7 @@
             </div>
         </div>
         <div class="social-links">
-            <a href="#" class="social-link email" onclick="showEmail(event)">
-                <i class="fas fa-envelope"></i>
-                Personal Email<span style="display:none">gangyan58@gmail.com</span>
-            </a>
+            <a href="mailto:gangyan58@gmail.com" class="social-link email"><i class="fas fa-envelope"></i>Personal Email</a>
             <a href="https://scholar.google.com/citations?user=wyHzGcgAAAAJ&amp;hl=en" class="social-link google-scholar" target="_blank" rel="noopener noreferrer">
                 <i class="fas fa-graduation-cap"></i>
                 Google Scholar
@@ -69,10 +66,10 @@
                 <!--<p> 
                     I have been fortunate to receive mentorship from Prof. Changliang Zou, Prof. Jian Li, and Prof. Wan Du, whose guidance has shaped my academic and research journey. My experience also includes working as a Technical Researcher at AT&T Shannon Lab, bridging academic insights with industry applications. 
                 </p>-->
-                <div class="collapsible-section">
-                    <a class="toggle-link" onclick="toggleSection('about-details')">Read More >></a>
-                    <div id="about-details" style="display: none; margin-top: 10px;">
-                        <h3>Education Experience</h3>
+                <details class="collapsible-section">
+                    <summary>Education and appointments</summary>
+                    <div id="about-details">
+                        <h3>Education</h3>
                         <ul>
                             <li>Ph.D. in Electrical & Computer Engineering, <a href="https://www.binghamton.edu/" target="_blank">SUNY-Binghamton University</a>, 2023<br>
                                 <em>
@@ -105,14 +102,14 @@
                             </li>
                         </ul>
                     </div>
-                </div>
- 
+                </details>
+
                 <h2>Research Interests</h2>
                 <p>
-                    My research lies at the intersection of networked systems, distributed intelligence, and trustworthy AI. Current directions include network optimization and cloud-edge systems; federated learning and trustworthy distributed intelligence; foundation models and trustworthy reasoning; optimization and security for AI agents; AI for Science and computational discovery; and recommender systems and data intelligence. My group develops principled methods and deployable systems for efficient, reliable, and secure intelligent computing.
+                    I study how to make networked AI systems efficient, reliable, and secure. At <a href="https://www.nodi-lab.org/">NODI Lab</a>, we work on network optimization, cloud–edge systems, federated learning, and trustworthy inference. We also study the efficiency and security of AI agents, with applications in scientific discovery and recommender systems.
                 </p>
 
-                <h2>Join NODI Lab.</h2>
+                <h2>Join NODI Lab</h2>
                     <p>
                         NODI Lab plans to recruit <span class="highlight">three academic-track Ph.D. students</span> for Fall 2027, including direct-entry applicants, and <span class="highlight">five master's students</span> through China's recommendation-based graduate admissions pathway. Final quotas, eligibility requirements, and admissions procedures are subject to official notices from Jilin University and the College.
                     </p>
@@ -122,6 +119,22 @@
 
 
                 <h2>Recent News</h2>
+                <p class="funding-note"><a href="project.html">Research funding</a> · Two projects supported by the Education Department of Jilin Province run from January 2027 through December 2028. Yitong Ma and I jointly lead the doctoral research project.</p>
+                    <div class="news-item">
+                        <p><strong>[December 2026]</strong> <span class="category-paper">[Paper]</span> Two of our papers were accepted to <a href="publications.html#iclr-2027">ICLR 2027</a>. One studies how imperfect request matching affects shadow evaluation. The other introduces SEFIR, a safety detector for frozen multimodal large language models.</p>
+                    </div>
+                    <div class="news-item">
+                        <p><strong>[November 2026]</strong> <span class="category-paper">[Paper]</span> Two papers were accepted to <a href="publications.html#kdd-2027">ACM KDD 2027</a>. FedSCAN defends federated LoRA training against malicious updates. ECoR protects sensitive attributes during split inference.</p>
+                    </div>
+                    <div class="news-item">
+                        <p><strong>[November 2026]</strong> <span class="category-paper">[Paper]</span> Two papers were accepted to <a href="publications.html#wsdm-2027">ACM WSDM 2027</a>. FAIRDARC addresses group fairness in federated visual learning, and BRIFi detects poisoned samples during local training.</p>
+                    </div>
+                    <div class="news-item">
+                        <p><strong>[November 2026]</strong> <span class="category-service">[Talk]</span> Yitong Ma presented our work on robust federated aggregation at ACM CIKM 2026 in Rome.</p>
+                    </div>
+                    <div class="news-item">
+                        <p><strong>[October 2026]</strong> <span class="category-service">[Award]</span> Our Ph.D. student Yitong Ma was selected for the 2026 doctoral talent development program of the China Association for Science and Technology (CAST).</p>
+                    </div>
                     <div class="news-item">
                         <p><strong>[September 2026]</strong> <span class="category-service">[Talk]</span> I presented “Trustworthy Adaptation in Complex Environments: From Structural Identification to Influence Control” at the 50th Anniversary Celebration of Computer Science at Jilin University.</p>
                     </div>
@@ -138,74 +151,20 @@
                         <p><strong>[July 2026]</strong> <span class="category-news">[Exchange]</span> NODI Lab members attended WAIC 2026 and discussed potential collaborations in medical and financial agents, AI-assisted drug discovery, and agent security.</p>
                     </div>
                     <div class="news-item">
+                        <p><strong>[July 2026]</strong> <span class="category-service">[Talk]</span> Yitong Ma presented our work on computing networks and distributed systems at CCF Computility 2026.</p>
+                    </div>
+                    <div class="news-item">
                         <p><strong>[June 2026]</strong> <span class="category-paper">[Paper]</span> Our paper on identifiable personalization for federated parameter-efficient fine-tuning was accepted to ECCV 2026.</p>
                     </div>
                     <div class="news-item">
                         <p><strong>[June 2026]</strong> <span class="category-paper">[Paper]</span> Two papers on robust optimization and per-base risk prediction for DNA data storage were accepted to ACM KDD 2026.</p>
                     </div>
                     <div class="news-item">
-                        <p><strong>[January 2026]</strong> <span class="category-paper">[Paper]</span> Our paper "MaRS: Memory-Adaptive Routing for Reliable Capacity Expansion and Knowledge Retention" accepted to ICLR 2026.</p>
+                        <p><strong>[January 2026]</strong> <span class="category-paper">[Paper]</span> Our paper "MaRS: Memory-Adaptive Routing for Reliable Capacity Expansion and Knowledge Retention" was accepted to ICLR 2026.</p>
                     </div>
             </div>
         </div>
     </div>
-
-    <script>
-        function showEmail(event) {
-            event.preventDefault();  
-            var emailLink = event.target.closest('a');
-            var hiddenPart = emailLink.querySelector('span').textContent;
-            alert('My personal email address is: ' + hiddenPart);
-        }
-
-        function toggleSection(sectionId) {
-            var section = document.getElementById(sectionId);
-            if (section.style.display === "none" || section.style.display === "") {
-                section.style.display = "block";
-            } else {
-                section.style.display = "none";
-            }
-        }
-    </script>
-    
-    <style>
-    .category-service {
-        color: #007BFF; /* Blue for service-related items */
-        font-weight: bold;
-    }
-    .category-paper {
-        color: #28A745; /* Green for paper announcements */
-        font-weight: bold;
-    }
-    .category-news {
-        color: #FFC107; /* Yellow for general news updates */
-        font-weight: bold;
-    }
-    .category-other {
-        color: #6C757D; /* Gray for any other categories */
-        font-weight: bold;
-    }
-    .category-position {
-        color: #DC3545; /* Red for position-related announcements */
-        font-weight: bold;
-    }
-    </style>
-    
-    <style>
-        .toggle-link {
-            font-size: 14px;
-            color: #007BFF;
-            text-decoration: underline;
-            cursor: pointer;
-            display: inline-block;
-            margin-top: 5px;
-        }
-
-        .toggle-link:hover {
-            text-decoration: none;
-            color: #0056b3;
-        }
-    </style>
 
     <footer class="copyright">
         &copy; 2026 Gang Yan, Jilin University. All rights reserved.
